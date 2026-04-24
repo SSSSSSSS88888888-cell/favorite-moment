@@ -1,0 +1,9 @@
+{
+  "name": "favorite-moment",
+  "version": "1.0.0",
+  "description": "今日のお気に入り瞬間 - App #37 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
